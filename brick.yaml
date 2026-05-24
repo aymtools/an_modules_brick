@@ -1,0 +1,24 @@
+name: an_modules
+description: A Brick For Create templates Based On an_modules Brick.
+version: 0.1.0+1
+repository: https://github.com/aymtools/an_modules_brick
+
+environment:
+  mason: ">=0.1.0-dev.52 <1.0.0"
+
+vars:
+  type:
+    type: enum
+    description: The type of modules used.
+    prompt: What type of modules do you want to use?
+    default: package
+    values:
+      - package
+      - app
+      - project
+
+  name:
+    type: string
+    description: The name of the modules
+    prompt: What is your modules called?
+    default: my_modules

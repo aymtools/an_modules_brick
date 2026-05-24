@@ -1,0 +1,30 @@
+name: common
+description: "A new Flutter package project."
+version: 0.0.1
+homepage:
+
+environment:
+  sdk: ^3.6.2
+  flutter: ^3.27.4
+
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        dartPluginClass: Common
+      ios:
+        dartPluginClass: Common
+      windows:
+        dartPluginClass: Common
+      macos:
+        dartPluginClass: Common
+      linux:
+        dartPluginClass: Common
